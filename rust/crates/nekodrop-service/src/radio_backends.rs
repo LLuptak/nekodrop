@@ -310,7 +310,6 @@ pub fn chip_traits(chip: ChipKind) -> ChipTraits {
         },
         ChipKind::Iwm => ChipTraits {
             stop: RadioStop::QuitCheckExit,
-            station_on_awdl_channel: true,
             ..Default::default()
         },
         ChipKind::Rtl8852 | ChipKind::Rtl8852Usb => ChipTraits {
@@ -846,7 +845,6 @@ mod tests {
                 ChipKind::Iwm,
                 ChipTraits {
                     stop: RadioStop::QuitCheckExit,
-                    station_on_awdl_channel: true,
                     ..Default::default()
                 },
             ),
